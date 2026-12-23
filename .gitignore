@@ -1,0 +1,5 @@
+token.txt
+bot.log
+bot.out.log
+bot.err.log
+__pycache__/

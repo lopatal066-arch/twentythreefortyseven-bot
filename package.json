@@ -1,0 +1,7 @@
+{
+  "name": "twentythreefortyseven-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram bot for the 23:47 page, runs on GitHub Actions"
+}
